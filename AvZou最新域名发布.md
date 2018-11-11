@@ -2,8 +2,8 @@
 
 [www.avzou.com](https://avzou.com)
 
-最新地址一：www.zou10.com
-最新地址二：www.zou11.com
+最新地址一：[www.zou10.com](https://www.zou10.com)
+最新地址二：[www.zou11.com](https://www.zou11.com)
 
 请收藏这个页面。如果发现打不开或者被跳转的情况，请及时联系：3426274604
 
